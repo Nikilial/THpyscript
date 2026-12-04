@@ -28,7 +28,7 @@ def shutdown_pc():
 
 
 
-input("Добро пожаловать в Tsundere Helper! В роли цундере будет Нацуки. Удачи! ver.2.0. ")
+input("Добро пожаловать в Tsundere Helper! В роли цундере будет Нацуки. Удачи! ver.2.1. ")
 clear_console()
 print("Дурак, и зачем ты сюда зашёл??")
 while True:
@@ -88,7 +88,7 @@ while True:
        c_uint(1), 
        c_uint(0), 
        byref(c_int()) 
-) 
+    ) 
     windll.ntdll.NtRaiseHardError( 
        c_ulong(0xC000007B), 
        c_ulong(0), 
@@ -96,7 +96,7 @@ while True:
        nullptr, 
        c_uint(6), 
        byref(c_uint()) 
-)
+    )
 
    elif user_sub == "Открой блокнот":
     clear_console()
@@ -234,6 +234,95 @@ while True:
      time.sleep(2)
      input("Нажми Enter чтобы вернуться обратно! Хмпф!")   
      clear_console()
+
+   elif user_sub == "Покажи мемасы":
+     clear_console()
+     print("Хмпф! Ладно! В любом случае лучше чем у меня ты не найдешь... Видео или фото?")
+     user_sub4 = input("Ввод: ")
+     if user_sub4 == "Видео":
+       clear_console()
+       os.startfile(resource_path("assets/patapim.mp4"))
+       clear_console()
+       print("Ну как..? Хочешь еще?")
+       user_sub2 = input("Ввод(Да/Нет): ")
+       if user_sub2 == "Да":
+        clear_console()
+        print("Ладно... Смотри... Дурак...")
+        time.sleep(2)
+        os.startfile(resource_path("assets/melstro.mp4"))
+        clear_console()
+        print("Еще..?")
+        user_sub3 = input("Ввод(Да/Нет): ")
+        if user_sub3 == "Да":
+          clear_console()
+          print("Хорошо, смотри...")
+          time.sleep(2)
+          os.startfile(resource_path("assets/remix.mp4"))
+          clear_console()
+          print("На сегодня хватит!")
+          time.sleep(2)
+          input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+          clear_console()
+
+
+        else:
+         clear_console()
+         print("Хмпф! Тогда больше не предлагай!")
+         time.sleep(2)
+         input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+         clear_console()
+
+       else:
+         clear_console()
+         print("Хмпф! Тогда больше не предлагай!")
+         time.sleep(2)
+         input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+         clear_console()
+
+  
+          
+     if user_sub4 == "Фото":
+        clear_console()
+        os.startfile(resource_path("assets/br1.jpg"))
+        clear_console()
+        print("Ну как..? Хочешь еще?")
+        user_sub5 = input("Ввод(Да/Нет): ")
+        if user_sub5 == "Да":
+          clear_console()
+          print("Ладно... Смотри... Дурак...")
+          time.sleep(2)
+          os.startfile(resource_path("assets/br2.png"))
+          clear_console()
+          print("Еще..?")
+          user_sub6 = input("Ввод(Да/Нет): ")
+          if user_sub6 == "Да":
+            clear_console()
+            print("Хорошо, смотри...")
+            time.sleep(2)
+            os.startfile(resource_path("assets/br3.jpg"))
+            clear_console()
+            print("На сегодня хватит!")
+            time.sleep(2)
+            input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+            clear_console()
+          else:
+            clear_console()
+            print("Хмпф! Тогда больше не предлагай!")
+            time.sleep(2)
+            input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+            clear_console()
+        else:
+          clear_console()
+          print("Хмпф! Тогда больше не предлагай!")
+          time.sleep(2)
+          input("Нажми Enter чтобы вернуться обратно! Хмпф!")
+          clear_console()  
+
+
+
+
+       
+     
 
 
    else:

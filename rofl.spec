@@ -5,7 +5,7 @@ a = Analysis(
     ['rofl.py'],
     pathex=[],
     binaries=[],
-    datas=[('C:/Users/alese/OneDrive/Документы/Python/assets', 'assets')],
+    datas=[('C:/Users/alese/OneDrive/Документы/Python/THpyscript/assets', 'assets')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
